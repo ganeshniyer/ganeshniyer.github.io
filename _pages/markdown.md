@@ -45,7 +45,7 @@ Traditional theatre arts such as Kathakali from India and Wayang Kulit from Indo
 
 2026 Vigneshwar Hariharan, Chithra Reghuvaran, Arlene John, Nhat Pham, Omer Rana, Deepu John, Ganesh Neelakanta Iyer, "EEG-FuseFormer: A Transformer-Driven Feature Fusion Framework for Seizure Onset Prediction", IEEE International Instrumentation and Measurement Technology Conference (I2MTC) 2026, doi: 10.1109/I2MTC66907.2026.11694865
 
-2026 Qingyuan Wang, Ganesh Neelakanta Iyer, Deepu John, Dynamic Model Mixtures for Efficient AI Inference in Real-Time Biomedical Applications, IEEE Transactions on Instrumentation & Measurement, Accepted for publication in 2026
+2026 Guoxin Wang, Qingyuan Wang, Ganesh Neelakanta Iyer, Deepu John, Dynamic Model Mixtures for Efficient AI Inference in Real-Time Biomedical Applications, IEEE Transactions on Instrumentation & Measurement, 2026, doi: 10.1109/TIM.2026.3657491
 
 2026 Lim Song Yang, Samuel, Tang Bo Kuan, Tham Rui Cong, Julian Rosas Scull, Alejandro Adorjan, Ganesh Neelakanta Iyer, AI Enabled Agile Project Management Platform for Learning and Assessment in Software Engineering Education, IEEE EDUCON 2026 Egypt
 
@@ -106,8 +106,6 @@ Autoencoders for ECG Analysis", Biomedical circuits and systems conference, IEEE
 2020 Lakshmi Tulasi Bhavanam and Dr. Ganesh Neelakanta Iyer, “On the Classification of Kathakali Hand Gestures Using Support Vector Machines and Convolutional Neural Networks”, in International Conference on Artificial Intelligence and Signal Processing (AISP) 2020, VIT, Amaravathi, India, 2020.
 
 2019 Dr. Ganesh Neelakanta Iyer and Kon, P. E. - Y., “B-Coop: A Novel Cooperation Enforcement Scheme for Wireless Networks”, in 26th IEEE International Conference on Telecommunications (IEEE ICT 2019), Hanoi, Vietnam, April 8-10,, Hanoi, Vietnam, April 8-10 2019, 2019.
-
-2019 Lakshmi Tulasi Bhavanam and Dr. Ganesh Neelakanta Iyer, “On the Classification of Kathakali Hand Gestures Using Support Vector Machines and Convolutional Neural Networks”, in International Conference on Artificial Intelligence and Signal Processing (AISP) 2020, VIT, Amaravathi, India, 2020.
 
 2018 Dr. Ganesh Neelakanta Iyer, “Evolutionary Games for Cloud, Edge and Fog Computing – A Comprehensive Study”, in 5th International Conference on Computational Intelligence in Data Mining (ICCIDM-2018), Odisha, India , 2018.
 
