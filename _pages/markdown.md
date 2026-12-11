@@ -41,6 +41,10 @@ Traditional theatre arts such as Kathakali from India and Wayang Kulit from Indo
 
 ## Publications [Full LIST](https://orcid.org/0000-0003-4728-0225)
 
+2026 Xiaolin Li, Long Nguyen, Sean Lim, Guoxin Wang, Rajesh Panicker, Declan Delaney, Ganesh Neelakanta Iyer, Deepu John, "Neural Architecture Search-Based ECG Classification for Low-Power Edge Deployment in IoT Healthcare Systems", IEEE Journal of Translational Engineering in Health and Medicine, 2026, doi: 10.1109/JTEHM.2026.3701554
+
+2026 Vigneshwar Hariharan, Chithra Reghuvaran, Arlene John, Nhat Pham, Omer Rana, Deepu John, Ganesh Neelakanta Iyer, "EEG-FuseFormer: A Transformer-Driven Feature Fusion Framework for Seizure Onset Prediction", IEEE International Instrumentation and Measurement Technology Conference (I2MTC) 2026, doi: 10.1109/I2MTC66907.2026.11694865
+
 2026 Qingyuan Wang, Ganesh Neelakanta Iyer, Deepu John, Dynamic Model Mixtures for Efficient AI Inference in Real-Time Biomedical Applications, IEEE Transactions on Instrumentation & Measurement, Accepted for publication in 2026
 
 2026 Lim Song Yang, Samuel, Tang Bo Kuan, Tham Rui Cong, Julian Rosas Scull, Alejandro Adorjan, Ganesh Neelakanta Iyer, AI Enabled Agile Project Management Platform for Learning and Assessment in Software Engineering Education, IEEE EDUCON 2026 Egypt
